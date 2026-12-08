@@ -11,9 +11,7 @@ Proyecto final integrador de **Aplicaciones Web I** (IEFI), Colegio Universitari
 ## Descripción
 
 Nimbo Store es una tienda online que funciona por completo en el navegador. Vende productos en
-**5 categorías**: Tecnología, Hogar, Deportes, Moda y Libros. La categoría Libros reúne sagas y
-colecciones: Harry Potter, Canción de hielo y fuego (Game of Thrones), Crónica del asesino de reyes
-(Patrick Rothfuss) y las obras completas de Edgar Allan Poe. Se puede recorrer sin iniciar sesión.
+**5 categorías**: Tecnología, Hogar, Deportes, Moda y Libros. Se puede recorrer sin iniciar sesión.
 Para agregar productos al carrito hay que iniciar sesión.
 
 ### Arquitectura
