@@ -5,8 +5,8 @@ Proyecto final integrador de **Aplicaciones Web I** (IEFI), Colegio Universitari
 - **Alumno:** Ignacio Alvarez
 - **Carrera:** Analista de sistemas
 - **Docente:** Antonio Caminos
-- **Sitio desplegado:** https://alvarezli.github.io/EntregaFinalAW1/
-- **Repositorio:** https://github.com/AlvarezLI/EntregaFinalAW1
+- **Sitio desplegado:** https://alvarezli.github.io/EntregaFinalAW1//
+- **Repositorio:** https://github.com/AlvarezLI/EntregaFinalAW1/
 
 ## Descripción
 
