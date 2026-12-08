@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Nimbo Store: tienda online de tecnología, hogar, deportes, moda y libros. Envíos a todo el país y cuotas sin interés.">
+  <title>Nimbo Store | Inicio</title>
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+  <link rel="stylesheet" href="css/styles.css">
+  <!-- Se carga antes de pintar para aplicar el tema guardado -->
+  <script src="js/preferencias.js"></script>
+</head>
+<body data-base="./" data-pagina="inicio">
+  <a class="skip-link" href="#contenido">Saltar al contenido principal</a>
+
+  <!-- Navbar inyectado por js/navbar.js -->
+  <header id="navbar"></header>
+
+  <main id="contenido" tabindex="-1">
+    <!-- Hero -->
+    <section class="hero" aria-labelledby="titulo-hero">
+      <!-- Nubes decorativas (mismo dibujo que el logo) -->
+      <svg class="hero__nube hero__nube--1" viewBox="0 0 64 64" aria-hidden="true" focusable="false">
+        <path d="M20 44h25a9 9 0 0 0 1.3-17.9A12 12 0 0 0 23.5 24 10 10 0 0 0 20 44z"/>
+      </svg>
+      <svg class="hero__nube hero__nube--2" viewBox="0 0 64 64" aria-hidden="true" focusable="false">
+        <path d="M20 44h25a9 9 0 0 0 1.3-17.9A12 12 0 0 0 23.5 24 10 10 0 0 0 20 44z"/>
+      </svg>
+
+      <div class="container hero__contenido">
+        <div class="hero__texto">
+          <p class="hero__etiqueta"><i class="bi bi-stars me-1" aria-hidden="true"></i>Nueva temporada 2026</p>
+          <h1 id="titulo-hero">Todo lo que necesitás, <span class="hero__resaltado">en un solo lugar.</span></h1>
+          <p class="hero__bajada">Tecnología, hogar, deportes, moda y libros con envío gratis desde $100.000
+            y hasta 6 cuotas sin interés.</p>
+          <div class="hero__botones">
+            <a href="#categorias" class="btn btn-acento btn-lg">
+              <i class="bi bi-grid me-1" aria-hidden="true"></i>Ver categorías
+            </a>
+            <a href="#destacados-titulo" class="btn btn-outline-light btn-lg">Productos destacados</a>
+          </div>
+          <ul class="hero__datos" aria-label="Nimbo Store en números">
+            <li><strong>5</strong><span>categorías</span></li>
+            <li><strong>+20</strong><span>productos</span></li>
+            <li><strong>6</strong><span>cuotas sin interés</span></li>
+          </ul>
+        </div>
+
+        <div class="hero__visual">
+          <div class="hero__mosaico">
+            <img class="hero__foto hero__foto--a" src="assets/img/categorias/tecnologia.avif" alt="Notebook, celular y auriculares sobre una mesa de madera" width="400" height="500">
+            <img class="hero__foto hero__foto--b" src="assets/img/categorias/libros.jpg" alt="Pila de libros antiguos junto a una taza de café" width="300" height="200">
+            <img class="hero__foto hero__foto--c" src="assets/img/categorias/hogar.jpg" alt="Rincón de living con sillón blanco, lámpara de pie y biblioteca" width="300" height="380">
+            <img class="hero__foto hero__foto--d" src="assets/img/categorias/deportes.jpg" alt="Pelotas de distintos deportes, raquetas, zapatillas y guante de béisbol sobre césped" width="300" height="300">
+          </div>
+
+          <aside class="hero__cupon" aria-labelledby="titulo-promo">
+            <p class="hero__cupon-off" aria-hidden="true">10%<small>OFF</small></p>
+            <div>
+              <h2 class="h6 fw-bold mb-1" id="titulo-promo">En tu primera compra</h2>
+              <p class="small mb-0">Usá el cupón <code>BIENVENIDA10</code> en el carrito.</p>
+            </div>
+          </aside>
+
+          <p class="hero__chip"><i class="bi bi-truck me-1" aria-hidden="true"></i>Envío gratis desde $100.000</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Beneficios (Flexbox) -->
+    <section class="seccion seccion--alterna pt-4 pb-4" aria-label="Beneficios de comprar en Nimbo Store">
+      <div class="container">
+        <ul class="beneficios">
+          <li class="beneficio">
+            <i class="bi bi-truck" aria-hidden="true"></i>
+            <div><strong>Envío gratis</strong><p>En compras desde $100.000</p></div>
+          </li>
+          <li class="beneficio">
+            <i class="bi bi-credit-card" aria-hidden="true"></i>
+            <div><strong>6 cuotas sin interés</strong><p>Con todas las tarjetas</p></div>
+          </li>
+          <li class="beneficio">
+            <i class="bi bi-arrow-repeat" aria-hidden="true"></i>
+            <div><strong>Cambios sin cargo</strong><p>Hasta 30 días después</p></div>
+          </li>
+          <li class="beneficio">
+            <i class="bi bi-shield-check" aria-hidden="true"></i>
+            <div><strong>Compra protegida</strong><p>Tus datos siempre seguros</p></div>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Categorías (Grid) -->
+    <section class="seccion" id="categorias" aria-labelledby="titulo-categorias">
+      <div class="container">
+        <div class="mb-4">
+          <h2 class="titulo-seccion" id="titulo-categorias">Explorá nuestras categorías</h2>
+          <p class="text-body-secondary mb-0">Elegí una categoría para ver todos sus productos.</p>
+        </div>
+        <div class="grid-categorias">
+          <a class="categoria" href="pages/tecnologia.html">
+            <img src="assets/img/categorias/tecnologia.avif" alt="Notebook, celular y auriculares sobre una mesa de madera" loading="lazy">
+            <div class="categoria__texto">
+              <h3 class="h4">Tecnología</h3>
+              <p>Audio, periféricos y gadgets para tu día a día.</p>
+            </div>
+          </a>
+          <a class="categoria" href="pages/hogar.html">
+            <img src="assets/img/categorias/hogar.jpg" alt="Rincón de living con sillón blanco, lámpara de pie y biblioteca" loading="lazy">
+            <div class="categoria__texto">
+              <h3 class="h5">Hogar</h3>
+              <p>Cocina, iluminación y blanquería.</p>
+            </div>
+          </a>
+          <a class="categoria" href="pages/deportes.html">
+            <img src="assets/img/categorias/deportes.jpg" alt="Pelotas de distintos deportes, raquetas, zapatillas y guante de béisbol sobre césped" loading="lazy">
+            <div class="categoria__texto">
+              <h3 class="h5">Deportes</h3>
+              <p>Para entrenar en casa o al aire libre.</p>
+            </div>
+          </a>
+          <a class="categoria" href="pages/moda.html">
+            <img src="assets/img/categorias/moda.webp" alt="Perchero con campera, mochila y sombrero, y zapatos en una zapatera" loading="lazy">
+            <div class="categoria__texto">
+              <h3 class="h5">Moda</h3>
+              <p>Indumentaria y accesorios urbanos.</p>
+            </div>
+          </a>
+          <a class="categoria" href="pages/libros.html">
+            <img src="assets/img/categorias/libros.jpg" alt="Pila de libros antiguos junto a una taza de café" loading="lazy">
+            <div class="categoria__texto">
+              <h3 class="h5">Libros</h3>
+              <p>Sagas de fantasía y clásicos del misterio.</p>
+            </div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Destacados (cargados con fetch) -->
+    <section class="seccion seccion--alterna" aria-labelledby="destacados-titulo">
+      <div class="container">
+        <div class="mb-4">
+          <h2 class="titulo-seccion" id="destacados-titulo">Productos destacados</h2>
+          <p class="text-body-secondary mb-0">Los más elegidos de la temporada.</p>
+        </div>
+        <div id="destacados" class="grid-productos" aria-live="polite"></div>
+      </div>
+    </section>
+
+    <!-- Llamado a registrarse -->
+    <section class="seccion" aria-labelledby="titulo-banner">
+      <div class="container">
+        <div class="banner-registro">
+          <div>
+            <h2 class="h3" id="titulo-banner">¿Todavía no tenés cuenta?</h2>
+            <p class="mb-0">Registrate gratis para comprar y recibir ofertas exclusivas.</p>
+          </div>
+          <a href="pages/registro.html" class="btn btn-acento btn-lg">Crear mi cuenta</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer inyectado por js/footer.js -->
+  <footer id="footer"></footer>
+
+  <script defer src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script defer src="js/utils.js"></script>
+  <script defer src="js/validaciones.js"></script>
+  <script defer src="js/auth.js"></script>
+  <script defer src="js/navbar.js"></script>
+  <script defer src="js/footer.js"></script>
+  <script defer src="js/carrito.js"></script>
+  <script defer src="js/productos.js"></script>
+</body>
+</html>
