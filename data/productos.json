@@ -1,0 +1,224 @@
+{
+  "productos": [
+    {
+      "id": "tec-01",
+      "categoria": "tecnologia",
+      "nombre": "Auriculares inalámbricos Bluetooth 5.3",
+      "descripcion": "Cancelación pasiva de ruido, 30 horas de batería con el estuche y carga rápida USB-C.",
+      "precio": 38999,
+      "stock": 15,
+      "imagen": "assets/img/productos/tec-01.jpg",
+      "alt": "Auriculares inalámbricos negros dentro de su estuche de carga abierto",
+      "destacado": true
+    },
+    {
+      "id": "tec-02",
+      "categoria": "tecnologia",
+      "nombre": "Teclado mecánico compacto 65%",
+      "descripcion": "Switches intercambiables, retroiluminación RGB y conexión por cable o Bluetooth.",
+      "precio": 54999,
+      "stock": 8,
+      "imagen": "assets/img/productos/tec-02.jpg",
+      "alt": "Teclado mecánico compacto con teclas blancas y luces de colores",
+      "destacado": false
+    },
+    {
+      "id": "tec-03",
+      "categoria": "tecnologia",
+      "nombre": "Mouse ergonómico recargable",
+      "descripcion": "Diseño vertical que reduce la tensión de la muñeca, 6 botones y 4000 DPI ajustables.",
+      "precio": 21999,
+      "stock": 20,
+      "imagen": "assets/img/productos/tec-03.jpg",
+      "alt": "Mouse ergonómico vertical de color gris sobre un escritorio",
+      "destacado": false
+    },
+    {
+      "id": "tec-04",
+      "categoria": "tecnologia",
+      "nombre": "Parlante portátil resistente al agua",
+      "descripcion": "Certificación IPX7, sonido 360° y 12 horas de reproducción continua.",
+      "precio": 46999,
+      "stock": 10,
+      "imagen": "assets/img/productos/tec-04.jpg",
+      "alt": "Parlante portátil cilíndrico azul con gotas de agua",
+      "destacado": false
+    },
+    {
+      "id": "hog-01",
+      "categoria": "hogar",
+      "nombre": "Set de 3 sartenes antiadherentes",
+      "descripcion": "Medidas de 20, 24 y 28 cm. Aptas para inducción y libres de PFOA.",
+      "precio": 62999,
+      "stock": 6,
+      "imagen": "assets/img/productos/hog-01.jpg",
+      "alt": "Tres sartenes antiadherentes grises apiladas de mayor a menor",
+      "destacado": true
+    },
+    {
+      "id": "hog-02",
+      "categoria": "hogar",
+      "nombre": "Lámpara de escritorio LED regulable",
+      "descripcion": "Brazo articulado, 3 temperaturas de color y puerto USB para cargar el celular.",
+      "precio": 27999,
+      "stock": 12,
+      "imagen": "assets/img/productos/hog-02.jpg",
+      "alt": "Lámpara LED blanca de escritorio con brazo articulado y base cuadrada",
+      "destacado": false
+    },
+    {
+      "id": "hog-03",
+      "categoria": "hogar",
+      "nombre": "Juego de sábanas 2½ plazas",
+      "descripcion": "100% algodón de 180 hilos. Incluye sábana ajustable, sábana plana y 2 fundas.",
+      "precio": 41999,
+      "stock": 9,
+      "imagen": "assets/img/productos/hog-03.jpg",
+      "alt": "Juego de sábanas color beige dobladas sobre una cama",
+      "destacado": false
+    },
+    {
+      "id": "hog-04",
+      "categoria": "hogar",
+      "nombre": "Termo de acero inoxidable 1 L",
+      "descripcion": "Mantiene el agua caliente 24 horas. Pico cebador y manija plegable.",
+      "precio": 32999,
+      "stock": 18,
+      "imagen": "assets/img/productos/hog-04.jpg",
+      "alt": "Termo de acero inoxidable verde con pico cebador",
+      "destacado": false
+    },
+    {
+      "id": "dep-01",
+      "categoria": "deportes",
+      "nombre": "Mat de yoga antideslizante 6 mm",
+      "descripcion": "Material TPE ecológico, liviano y con correa para transportarlo.",
+      "precio": 18999,
+      "stock": 25,
+      "imagen": "assets/img/productos/dep-01.jpg",
+      "alt": "Mat de yoga violeta enrollado con su correa de transporte",
+      "destacado": true
+    },
+    {
+      "id": "dep-02",
+      "categoria": "deportes",
+      "nombre": "Pelota de fútbol N.º 5",
+      "descripcion": "Costura termosellada, ideal para césped natural o sintético.",
+      "precio": 24999,
+      "stock": 14,
+      "imagen": "assets/img/productos/dep-02.jpg",
+      "alt": "Varias pelotas de fútbol blancas con estrellas negras sobre una cancha de césped",
+      "destacado": false
+    },
+    {
+      "id": "dep-03",
+      "categoria": "deportes",
+      "nombre": "Set de mancuernas de neopreno 1 a 5 kg",
+      "descripcion": "Cinco mancuernas de colores (1, 2, 3, 4 y 5 kg) con recubrimiento antideslizante. Ideales para entrenar en casa.",
+      "precio": 45999,
+      "stock": 7,
+      "imagen": "assets/img/productos/dep-03.jpg",
+      "alt": "Cinco mancuernas de neopreno de colores con su peso marcado, de 1 a 5 kilos",
+      "destacado": false
+    },
+    {
+      "id": "dep-04",
+      "categoria": "deportes",
+      "nombre": "Botella deportiva 750 ml",
+      "descripcion": "Libre de BPA, con marcas de hidratación por horario y tapa antiderrame.",
+      "precio": 9999,
+      "stock": 40,
+      "imagen": "assets/img/productos/dep-04.jpg",
+      "alt": "Botella deportiva negra translúcida con pico rebatible y marcas de medida",
+      "destacado": false
+    },
+    {
+      "id": "mod-01",
+      "categoria": "moda",
+      "nombre": "Campera rompeviento unisex",
+      "descripcion": "Tela impermeable liviana, capucha ajustable y bolsillos con cierre.",
+      "precio": 69999,
+      "stock": 10,
+      "imagen": "assets/img/productos/mod-01.jpg",
+      "alt": "Campera rompeviento azul marino con capucha",
+      "destacado": true
+    },
+    {
+      "id": "mod-02",
+      "categoria": "moda",
+      "nombre": "Zapatillas urbanas",
+      "descripcion": "Capellada de lona, suela de goma vulcanizada y plantilla acolchada.",
+      "precio": 84999,
+      "stock": 6,
+      "imagen": "assets/img/productos/mod-02.jpg",
+      "alt": "Par de zapatillas urbanas blancas de lona",
+      "destacado": false
+    },
+    {
+      "id": "mod-03",
+      "categoria": "moda",
+      "nombre": "Mochila urbana 25 L",
+      "descripcion": "Compartimento acolchado para notebook de 15,6\" y puerto USB externo.",
+      "precio": 39999,
+      "stock": 13,
+      "imagen": "assets/img/productos/mod-03.jpg",
+      "alt": "Mochila urbana gris oscuro con varios bolsillos",
+      "destacado": false
+    },
+    {
+      "id": "mod-04",
+      "categoria": "moda",
+      "nombre": "Gorra de gabardina",
+      "descripcion": "Visera curva, regulable con hebilla metálica. Talle único.",
+      "precio": 12999,
+      "stock": 30,
+      "imagen": "assets/img/productos/mod-04.jpg",
+      "alt": "Gorra de gabardina color verde oliva con visera curva",
+      "destacado": false
+    },
+    {
+      "id": "lib-01",
+      "categoria": "libros",
+      "nombre": "Edgar Allan Poe — Obras completas",
+      "descripcion": "Estuche de 3 tomos con todos los cuentos, poemas y ensayos del maestro del terror y el misterio.",
+      "precio": 69999,
+      "stock": 8,
+      "imagen": "assets/img/productos/lib-01.jpg",
+      "alt": "Estuche rojo y negro de las obras completas de Edgar Allan Poe en tres tomos, con un cuervo en la tapa",
+      "destacado": false
+    },
+    {
+      "id": "lib-02",
+      "categoria": "libros",
+      "nombre": "Crónica del asesino de reyes — Patrick Rothfuss",
+      "descripcion": "El nombre del viento, El temor de un hombre sabio y La música del silencio: la historia de Kvothe.",
+      "precio": 59999,
+      "stock": 10,
+      "imagen": "assets/img/productos/lib-02.jpg",
+      "alt": "Libros El nombre del viento, El temor de un hombre sabio y La música del silencio de Patrick Rothfuss",
+      "destacado": false
+    },
+    {
+      "id": "lib-03",
+      "categoria": "libros",
+      "nombre": "Harry Potter — Saga completa",
+      "descripcion": "Los 7 libros de J. K. Rowling, de La piedra filosofal a Las reliquias de la Muerte.",
+      "precio": 149999,
+      "stock": 5,
+      "imagen": "assets/img/productos/lib-03.jpg",
+      "alt": "Los siete libros de la saga Harry Potter de J. K. Rowling sobre una mesa de madera",
+      "destacado": false
+    },
+    {
+      "id": "lib-04",
+      "categoria": "libros",
+      "nombre": "Canción de hielo y fuego — George R. R. Martin",
+      "descripcion": "La saga que inspiró Game of Thrones: de Juego de tronos a Danza de dragones (5 libros).",
+      "precio": 119999,
+      "stock": 6,
+      "imagen": "assets/img/productos/lib-04.jpg",
+      "alt": "Cinco libros de la saga Canción de hielo y fuego de George R. R. Martin",
+      "destacado": false
+    }
+  ]
+}
