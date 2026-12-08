@@ -99,4 +99,4 @@ Cupones válidos: `BIENVENIDA10` (10% de descuento) y `NIMBO15` (15% de descuent
 
 ## Deploy
 
-Publicado con **GitHub Pages**: *Settings → Pages → Branch: `main` / root*.
+Publicado con GitHub Pages.
