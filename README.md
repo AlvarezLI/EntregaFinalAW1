@@ -2,7 +2,7 @@
 
 Proyecto final integrador de **Aplicaciones Web I** (IEFI), Colegio Universitario IES Siglo 21.
 
-- **Alumno:** Ignacio Alvarez
+- **Alumno:** Luis Ignacio Alvarez
 - **Carrera:** Analista de sistemas
 - **Docente:** Antonio Caminos
 - **Sitio desplegado:** https://alvarezli.github.io/EntregaFinalAW1//
